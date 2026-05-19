@@ -1,0 +1,59 @@
+{
+    "users": [],
+    "posts": [
+      {
+        "id": "post_1",
+        "author": {
+          "id": "user_1",
+          "name": "John Doe",
+          "email": "john.doe@example.com",
+          "profileImageUrl": "https://via.placeholder.com/150"
+        },
+        "content": "Excited to announce that I’ve started my new role as a Software Engineer at TechCorp! 🚀 Looking forward to collaborating with an amazing team.",
+        "timestamp": "2025-04-14T10:00:00Z",
+        "likes": 15,
+        "comments": [
+          {
+            "id": "comment_1",
+            "author": {
+              "id": "user_2",
+              "name": "Jane Smith",
+              "email": "jane.smith@example.com",
+              "profileImageUrl": "https://via.placeholder.com/150"
+            },
+            "content": "Congratulations, John! Wishing you all the best in your new role!",
+            "timestamp": "2025-04-14T10:05:00Z",
+            "tags": []
+          }
+        ],
+        "tags": ["newjob", "softwareengineering"],
+        "mediaUrls": [],
+        "type": "text",
+        "shares": 3
+      },
+      {
+        "id": "post_2",
+        "author": {
+          "id": "user_2",
+          "name": "Jane Smith",
+          "email": "jane.smith@example.com",
+          "profileImageUrl": "https://via.placeholder.com/150"
+        },
+        "content": "Had an amazing time at the Flutter Dev Conference 2025! Sharing a quick snap from the event. #FlutterDev #TechConference",
+        "timestamp": "2025-04-14T11:30:00Z",
+        "likes": 25,
+        "comments": [],
+        "tags": ["FlutterDev", "TechConference"],
+        "mediaUrls": ["https://via.placeholder.com/600x400"],
+        "type": "image",
+        "shares": 5
+      }
+    ],
+    "pending": [],
+    "accepted": [],
+    "Request sent": [],
+    "requestCounts": {},
+    "savedPosts": {
+      "user_1": ["post_2"]
+    }
+  }
